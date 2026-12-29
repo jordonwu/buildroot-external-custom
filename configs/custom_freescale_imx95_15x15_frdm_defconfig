@@ -6,6 +6,11 @@ BR2_TOOLCHAIN_EXTERNAL=y
 BR2_TOOLCHAIN_EXTERNAL_BOOTLIN=y
 BR2_TOOLCHAIN_EXTERNAL_BOOTLIN_AARCH64_GLIBC_STABLE=y
 
+#Build optios
+BR2_DL_DIR="$(TOPDIR)/../../dl"
+BR2_CCACHE=y
+BR2_CCACHE_DIR="$(TOPDIR)/../../.br-ccache"
+
 BR2_GLOBAL_PATCH_DIR="board/freescale/imx95-15x15-frdm/patches"
 BR2_DOWNLOAD_FORCE_CHECK_HASHES=y
 BR2_ROOTFS_POST_IMAGE_SCRIPT="board/freescale/common/imx/imx95-bootloader-prepare.sh board/freescale/common/imx/post-image.sh"
