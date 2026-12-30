@@ -4,7 +4,7 @@ name: buildroot_sdk-ci_frdm-imx93
 
 on:
   push:
-    branches: ["main", "2024.11.x"]
+    branches: ["main", "2026.11.x"]
     paths:
       - 'configs/custom_frdm-imx93_defconfig'
       - 'utils/build_frdm-imx93.sh'
@@ -40,9 +40,9 @@ on:
 env:
   MANIFEST_URL: "https://github.com/jordonwu/buildroot_sdk-manifest.git"
   MANIFEST_BRANCHES_TAGS: "main"
-  MANIFEST_FILE: "2024.11.x.xml"
+  MANIFEST_FILE: "2026.11.x.xml"
   BUILD_SCRIPT: "build_frdm-imx93.sh"
-  BOARD: "frdm-imx93"
+  BUILD_BOARD: "frdm-imx93"
 
 jobs:
   buildroot_sdk-build:
@@ -92,8 +92,8 @@ jobs:
         echo '---start build with : $BUILD_SCRIPT---'
         bash ${BUILD_SCRIPT}
 
-    - name : Upload buildroot_sdk-${{env.BOARD}} output/images
+    - name : Upload buildroot_sdk-${{env.BUILD_BOARD}} output/images
       uses: actions/upload-artifact@master
       with:
-        name: buildroot_sdk-${{env.BOARD}}
-        path: /opt/buildroot_sdk/output_${{env.BOARD}}/images
+        name: buildroot_sdk-${{env.BUILD_BOARD}}
+        path: /opt/buildroot_sdk/output_${{env.BUILD_BOARD}}/images
