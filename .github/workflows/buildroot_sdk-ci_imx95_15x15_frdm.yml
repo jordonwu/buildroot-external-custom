@@ -42,7 +42,8 @@ env:
   MANIFEST_BRANCHES_TAGS: "main"
   MANIFEST_FILE: "2026.11.x.xml"
   BUILD_SCRIPT: "build_imx95_15x15_frdm.sh"
-  BOARD: "imx95_15x15_frdm"
+  # BOARD: "imx95_15x15_frdm"
+  BOARD: "mcimx95frdm"
 
 jobs:
   buildroot_sdk-build:
