@@ -42,8 +42,7 @@ env:
   MANIFEST_BRANCHES_TAGS: "main"
   MANIFEST_FILE: "2026.11.x.xml"
   BUILD_SCRIPT: "build_imx95_15x15_frdm.sh"
-  # BOARD: "imx95_15x15_frdm"
-  BOARD: "mcimx95frdm"
+  BUILD_BOARD: "imx95_15x15_frdm"  
 
 jobs:
   buildroot_sdk-build:
@@ -93,8 +92,8 @@ jobs:
         echo '---start build with : $BUILD_SCRIPT---'
         bash ${BUILD_SCRIPT}
 
-    - name : Upload buildroot_sdk-${{env.BOARD}} output/images
+    - name : Upload buildroot_sdk-${{env.BUILD_BOARD}} output/images
       uses: actions/upload-artifact@master
       with:
-        name: buildroot_sdk-${{env.BOARD}}
-        path: /opt/buildroot_sdk/output_${{env.BOARD}}/images
+        name: buildroot_sdk-${{env.BUILD_BOARD}}
+        path: /opt/buildroot_sdk/output_${{env.BUILD_BOARD}}/images
