@@ -17,7 +17,7 @@ env:
   MANIFEST_BRANCHES_TAGS: "main"
   MANIFEST_FILE: "2026.11.x.xml"
   BUILD_SCRIPT: "build_freescale_imx8mpevk.sh"
-  BUILD_BOARD: "imx8mpevk"
+  BUILD_BOARD: "freescale_imx8mpevk"
 
 jobs:
   buildroot_sdk-build:

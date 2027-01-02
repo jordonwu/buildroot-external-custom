@@ -17,7 +17,7 @@ env:
   MANIFEST_BRANCHES_TAGS: "main"
   MANIFEST_FILE: "2026.11.x.xml"
   BUILD_SCRIPT: "build_freescale_imx95_15x15_frdm.sh"
-  BUILD_BOARD: "imx95_15x15_frdm"  
+  BUILD_BOARD: "freescale_imx95_15x15_frdm"s
 
 jobs:
   buildroot_sdk-build:

@@ -17,7 +17,7 @@ env:
   MANIFEST_BRANCHES_TAGS: "main"
   MANIFEST_FILE: "2026.11.x.xml"
   BUILD_SCRIPT: "build_freescale_imx93evk.sh"
-  BUILD_BOARD: "imx93evk"
+  BUILD_BOARD: "freescale_imx93evk"
 
 jobs:
   buildroot_sdk-build:
