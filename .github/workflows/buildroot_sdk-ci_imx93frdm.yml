@@ -1,14 +1,14 @@
 # github actions for buildroot sdk of board frdm-imx93
 
-name: buildroot_sdk-ci_frdm-imx93
+name: buildroot_sdk-ci_imx93frdm
 
 on:
   push:
     branches: ["main", "2026.11.x"]
     paths:
-      - 'configs/custom_frdm-imx93_defconfig'
-      - 'utils/build_frdm-imx93.sh'
-      - '.github/workflows/buildroot_sdk-ci_frdm-imx93.yml'
+      - 'configs/custom_freescale_imx93frdm_defconfig'
+      - 'utils/build_imx93frdm.sh'
+      - '.github/workflows/buildroot_sdk-ci_imx93frdm.yml'
 
   workflow_dispatch:
     #inputs:
@@ -41,8 +41,8 @@ env:
   MANIFEST_URL: "https://github.com/jordonwu/buildroot_sdk-manifest.git"
   MANIFEST_BRANCHES_TAGS: "main"
   MANIFEST_FILE: "2026.11.x.xml"
-  BUILD_SCRIPT: "build_frdm-imx93.sh"
-  BUILD_BOARD: "frdm-imx93"
+  BUILD_SCRIPT: "build_imx93frdm.sh"
+  BUILD_BOARD: "imx93frdm"
 
 jobs:
   buildroot_sdk-build:
