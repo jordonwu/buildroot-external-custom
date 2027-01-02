@@ -12,7 +12,7 @@ BR2_TOOLCHAIN_EXTERNAL_ARM_AARCH64
 #Build optios
 BR2_DL_DIR="$(TOPDIR)/../../br-dl"
 BR2_CCACHE=y
-BR2_CCACHE_DIR="$(TOPDIR)/../../.br-ccache"
+BR2_CCACHE_DIR="$(TOPDIR)/../../br-ccache"
 
 BR2_PACKAGE_HOST_LINUX_HEADERS_CUSTOM_6_12=y
 #BR2_GLOBAL_PATCH_DIR="board/freescale/imx93evk/patches"
